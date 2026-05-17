@@ -92,7 +92,7 @@ I'm an Artificial Intelligence student with a deep passion for **Neural Networks
 
 Feel free to reach out if you'd like to collaborate on projects, discuss AI/ML topics, or explore internship opportunities!
 
-- 📧 **Email:** [email]
+- 📧 **Email:** [vilius.janciauskas@ktu.edu]
 
 ---
 
