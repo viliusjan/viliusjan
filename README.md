@@ -3,21 +3,16 @@
 I study artificial intelligence at KTU, in Kaunas.\
 I am looking for an AI, machine learning or Python internship. Lithuania, summer 2027.
 
-I draw the problem first. Then I question every step.
+**[A classifier that was quietly wrong](https://github.com/viliusjan/tf-image-basics)**\
+A swapped argument in my NumPy backprop. The network still trained, but plateaued at about 92%.\
+A gradient check fails on the 2025 code and passes on the fix.\
+MNIST 97.29%, CIFAR-10 80.11% test accuracy, single run.
 
-## What I built
+**[A Connect 4 opponent that looks five moves ahead](https://github.com/viliusjan/connect4-ai)**\
+Minimax with alpha-beta pruning. Median move 0.093 s. Python, Flask.
 
-**A classifier that was quietly wrong.**\
-Written in 2025. In 2026 a bug in its gradient was found and fixed.\
-A gradient check proved the fix.\
-[tf-image-basics](https://github.com/viliusjan/tf-image-basics)
-
-**A Connect 4 opponent that looks five moves ahead.**\
-[connect4-ai](https://github.com/viliusjan/connect4-ai)
-
-**Ente Auth codes in Firefox.**\
-Built with Claude Code. [On Firefox Add-ons.](https://addons.mozilla.org/firefox/addon/duckling-ente-auth/)\
-[duckling](https://github.com/viliusjan/duckling)
+**[Ente Auth codes in Firefox](https://github.com/viliusjan/duckling)**\
+TypeScript. Built with Claude Code. [On Firefox Add-ons.](https://addons.mozilla.org/firefox/addon/duckling-ente-auth/)
 
 I also teach maths to 13 students for the national exam.
 
